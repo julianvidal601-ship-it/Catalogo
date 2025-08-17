@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo de Ropa</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #0a0a0a;
+            color: white;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            text-align: center;
+            padding: 20px;
+            background: linear-gradient(90deg, #000000, #003366);
+        }
+        header h1 {
+            margin: 0;
+            font-size: 28px;
+            color: #1e90ff;
+        }
+        .catalogo {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+        .producto {
+            background-color: #111;
+            border: 1px solid #1e90ff;
+            border-radius: 10px;
+            padding: 15px;
+            text-align: center;
+        }
+        .producto img {
+            width: 100%;
+            border-radius: 10px;
+            object-fit: cover;
+        }
+        .producto h3 {
+            margin: 10px 0;
+            color: #1e90ff;
+        }
+        .btn-whatsapp {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 10px 15px;
+            background-color: #25d366;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+        .btn-whatsapp:hover {
+            background-color: #1da851;
+        }
+        footer {
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+            background: #000;
+            color: #aaa;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Catálogo Pilchas2k23</h1>
+        <p>LA MEJOR PILCHA</p>
+    </header>
+
+    <section class="catalogo">
+        <div class="producto">
+            <img src="img/nike-tech.jpg" alt="Nike Tech">
+            <h3>Nike Tech</h3>
+            <a class="btn-whatsapp" href="https://wa.me/5492984120889?text=Hola!%20Quiero%20más%20info%20del%20Nike%20Tech">Consultar</a>
+        </div>
+        <div class="producto">
+            <img src="img/remera-jordan.jpg" alt="Remera Jordan">
+            <h3>Remera Jordan</h3>
+            <a class="btn-whatsapp" href="https://wa.me/5492984120889?text=Hola!%20Quiero%20más%20info%20de%20la%20Remera%20Jordan">Consultar</a>
+        </div>
+        <div class="producto">
+            <img src="img/campera-bmw.jpg" alt="Campera BMW">
+            <h3>Campera BMW</h3>
+            <a class="btn-whatsapp" href="https://wa.me/5492984120889?text=Hola!%20Quiero%20más%20info%20de%20la%20Campera%20BMW">Consultar</a>
+        </div>
+        <div class="producto">
+            <img src="img/hoodie-denim-tears.jpg" alt="Hoodie Denim Tears">
+            <h3>Hoodie Denim Tears</h3>
+            <a class="btn-whatsapp" href="https://wa.me/5492984120889?text=Hola!%20Quiero%20más%20info%20del%20Hoodie%20Denim%20Tears">Consultar</a>
+        </div>
+        <div class="producto">
+            <img src="img/conjunto-nike-gr.jpg" alt="Conjunto Nike GR">
+            <h3>Conjunto Nike GR</h3>
+            <a class="btn-whatsapp" href="https://wa.me/5492984120889?text=Hola!%20Quiero%20más%20info%20del%20Conjunto%20Nike%20GR">Consultar</a>
+        </div>
+    </section>
+
+    <footer>
+        © 2025 Catálogo de Ropa - Todos los derechos reservados
+    </footer>
+</body>
+</html>
+
+
